@@ -38,12 +38,3 @@ Email: [rizkiw8778@gmail.com](mailto:rizkiw8778@gmail.com) · LinkedIn: [Rizki W
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-### GitHub Stats
-
-<p align="left">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=MrAlligator&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MrAlligator&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
