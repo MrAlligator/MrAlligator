@@ -1,9 +1,12 @@
-# Halo, saya [Rizki Widya Pratama] 👋
+# Rizki Widya Pratama
 
-Web Developer yang berpengalaman membangun dan memelihara aplikasi web menggunakan **PHP** (**Laravel**, **CodeIgniter 3 & 4**) serta **ColdFusion**. Terbiasa menangani antarmuka dengan **HTML, CSS, JavaScript, jQuery, dan Bootstrap**, serta mengelola database relasional di **SQL Server, MySQL, dan PostgreSQL**.
+**EN**  
+I'm a web developer working with PHP (Laravel, CodeIgniter 3 & 4) and ColdFusion. Day to day, I build and maintain enterprise web applications, write REST APIs, handle system migrations, and optimize queries across SQL Server, MySQL, and PostgreSQL.
 
-- 🌱 Fokus pengembangan: **Pengembangan aplikasi enterprise, REST API, migrasi sistem, dan optimasi query database**
-- 📫 Kontak: **[rizkiw8778@gmail.com.com](mailto:rizkiw8778@gmail.com)** | **[LinkedIn](https://www.linkedin.com/in/rizki-widya-pratama-570251349/)**
+**ID**  
+Saya web developer yang sehari-hari bekerja dengan PHP (Laravel, CodeIgniter 3 & 4) dan ColdFusion. Pekerjaan utama saya mencakup pengembangan dan pemeliharaan aplikasi web enterprise, pembuatan REST API, migrasi sistem, serta optimasi query di SQL Server, MySQL, dan PostgreSQL.
+
+Email: [rizkiw8778@gmail.com](mailto:rizkiw8778@gmail.com) · LinkedIn: [Rizki Widya Pratama](https://www.linkedin.com/in/rizki-widya-pratama-570251349/)
 
 ---
 
@@ -38,16 +41,9 @@ Web Developer yang berpengalaman membangun dan memelihara aplikasi web menggunak
 
 ---
 
-### Proyek Pilihan
-
-| Proyek | Stack | Deskripsi Singkat |
-| :--- | :--- | :--- |
-
----
-
-### Statistik GitHub
+### GitHub Stats
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MrAlligator&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrAlligator&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=MrAlligator&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MrAlligator&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
